@@ -12,7 +12,7 @@
 <p class="crumb"><a href="./">Rupo</a></p>
 <h1>Rupo Privacy Policy</h1>
 <p class="meta">Applies to the Rupo app for Android (package <code>dev.gunal.rupo</code>).<br>
-Last updated: 28 November 2026</p>
+Last updated: 10 December 2026</p>
 
 <div class="summary">
 <p><strong>In short.</strong> Rupo reads the SMS your bank and card send for each payment, and notes
@@ -41,11 +41,24 @@ Bank SMS, "Skipped SMS".</td>
 <tr>
 <td><strong>Location</strong>, including in the background</td>
 <td>Rupo collects location data to enable noting where each payment was made, even when the app is
-closed or not in use. It is also read when you tap "Use current location" to set Home or Office, and when
+closed or not in use. It is read when a payment SMS arrives, and when you open a UPI app through Rupo Pay.
+It is also read when you tap "Use current location" to set Home or Office, and when
 you tap "Try a fix now". When you open a payment, its position is shown on a map drawn by Google Maps, and
 the shops near it are listed from OpenStreetMap.</td>
 <td>The position, its accuracy and the time it was read, saved with the payment. The positions you set as
 Home and Office.</td>
+</tr>
+<tr>
+<td><strong>Rupo Pay</strong> (optional, off until you turn it on)</td>
+<td>Some banks send no SMS for small payments. When you open a UPI app through Rupo Pay, Rupo notes the
+time, which UPI app it opened and where the phone was, so it can ask you afterwards whether you paid, and
+how much. To offer your UPI apps, Rupo asks Android which apps on the phone take UPI payments; to let you
+add one by hand, it lists the apps in your app drawer. Rupo never sees inside the UPI app: not your PIN, your
+balance or the payment itself.</td>
+<td>For each tap: the time, the UPI app's name and the position, until you answer "Did you pay?" or for a
+week. A payment you add is kept like any other, with the amount you typed. The list of apps on the phone is
+not kept; Rupo remembers only which UPI apps you opened through it most recently, and any you added, so it
+can show them first.</td>
 </tr>
 <tr>
 <td><strong>Photos</strong> in the camera folder you choose (optional)</td>
